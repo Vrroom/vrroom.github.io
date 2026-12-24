@@ -26,6 +26,7 @@
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <link rel="stylesheet" href="static/css/index.css">
+    <link rel="stylesheet" href="static/css/esc.css">
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script defer src="static/js/fontawesome.all.min.js"></script>
@@ -77,9 +78,9 @@
             <h1 class="title is-1 publication-title">Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos</h1>
             <div class="is-size-5 publication-authors">
               <!-- Paper authors -->
-              <span class="author-block">Sumit Chaturvedi<sup>1</sup>,</span>
-              <span class="author-block">Suvrat Chaturvedi<sup>2</sup>,</span>
-              <span class="author-block">Julie Dorsey<sup>1</sup></span>
+              <span class="author-block"><a href="https://vrroom.github.io/" target="_blank">Sumit Chaturvedi</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://in.linkedin.com/in/suvrat-chaturvedi" target="_blank">Suvrat Chaturvedi</a><sup>2</sup>,</span>
+              <span class="author-block"><a href="https://seas.yale.edu/faculty-research/faculty-directory/julie-dorsey" target="_blank">Julie Dorsey</a><sup>1</sup></span>
             </div>
 
             <div class="is-size-5 publication-authors">
@@ -89,9 +90,9 @@
 
             <div class="column has-text-centered">
               <div class="publication-links">
-                <!-- Arxiv PDF link -->
+                <!-- Paper PDF -->
                 <span class="link-block">
-                  <a href="#" target="_blank"
+                  <a href="static/every_sign_counts.pdf" target="_blank"
                   class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fas fa-file-pdf"></i>
@@ -108,6 +109,27 @@
                       <i class="ai ai-arxiv"></i>
                     </span>
                     <span>arXiv</span>
+                  </a>
+                </span>
+
+                <!-- Dataset on Hugging Face -->
+                <span class="link-block">
+                  <a href="https://huggingface.co/datasets/sc0072/every-sign-counts" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <img src="static/images/hf_logo.svg" alt="Hugging Face">
+                    </span>
+                    <span>Dataset</span>
+                  </a>
+                </span>
+
+                <!-- Code, not released yet: no href, so it cannot be clicked -->
+                <span class="link-block">
+                  <a class="button is-normal is-rounded is-dark" disabled>
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code (coming soon)</span>
                   </a>
                 </span>
               </div>
@@ -135,13 +157,68 @@
             </iframe>
           </div>
           </div>
-          <h2 class="subtitle has-text-centered">
-            TEASER CAPTION
-          </h2>
         </div>
       </div>
     </section>
     <!-- End teaser video -->
+
+    <!-- Mini game: static/js/esc_game.js -->
+    <section class="section" id="minigame">
+      <div class="container is-max-desktop">
+        <div class="esc">
+          <h2>Can you spot the sign?</h2>
+          <div class="esc-sub">Play our Mini Game!</div>
+          <p class="esc-lead">If you are unfamiliar with Indian Sign Language, don't worry! Spotting signs is easy with practice!</p>
+
+          <div class="esc-game" id="game_stage">
+            <div class="esc-pair">
+              <div class="esc-panel">
+                <div>Find this sign: <b id="game_gloss"></b></div>
+                <div class="esc-box esc-square" id="game_dict_box">
+                  <video id="game_dict" muted loop playsinline preload="metadata"></video>
+                </div>
+              </div>
+              <div class="esc-panel">
+                <div class="esc-label-row">
+                  <span>News clip</span>
+                  <span class="esc-dim" id="game_count"></span>
+                </div>
+                <div class="esc-box esc-square" id="game_news_box">
+                  <video id="game_news" muted playsinline preload="metadata"></video>
+                  <img class="esc-verdict" id="game_verdict" alt="" hidden>
+                  <div class="esc-band" id="game_band" hidden><b id="game_grade"></b><span id="game_where"> We think this is where it is</span></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="esc-caption" id="game_caption"></p>
+
+            <div class="esc-bar" id="game_bar">
+              <div class="esc-bar-fill"></div>
+              <div class="esc-bar-span" hidden></div>
+              <div class="esc-bar-mark" hidden></div>
+              <div class="esc-bar-head"></div>
+            </div>
+
+            <div class="esc-row">
+              <button type="button" id="game_play" disabled>Play</button>
+              <button type="button" id="game_mark" class="esc-main esc-right" disabled>Mark sign</button>
+            </div>
+
+            <div class="esc-over" id="game_end" hidden>
+              <div class="esc-banner">
+                <img id="game_figure" alt="A stick figure signing thank you">
+                <div class="esc-banner-text">
+                  <b>Thank you for playing!</b>
+                  <span id="game_score"></span>
+                </div>
+              </div>
+              <button type="button" id="game_again">Play again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Paper abstract -->
     <section class="section hero is-light">
@@ -149,7 +226,7 @@
         <div class="columns is-centered has-text-centered">
           <div class="column is-four-fifths">
             <h2 class="title is-3">Abstract</h2>
-            <div class="content has-text-justified">
+            <div class="content has-text-left">
               <p>
               Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We build the first, mining a subtitled news channel over several rounds. In each round, a backbone, initially pretrained on BSL, proposes candidate exemplars of every sign in a sign bank from subtitle cues, by similarity to its dictionary clip. An annotator verifies them, accepted ones join the sign's reference set, and the backbone is finetuned on them for the next round. This works as (i) the BSL backbone bootstraps the loop without any ISL training, and (ii) in-domain exemplars improve proposals. We collect ISL-5K, 33.5K verified exemplars over 5.5K signs, and release two benchmarks. ISL-Spot provides the first dense sign-level annotations of ISL, for sign-spotting, isolated recognition of co-articulated signs, continuous recognition, and gloss-to-English translation. ISL-Live is a set of isolated signs recorded in the wild. On ISL-Spot, adding the collected exemplars as references improves sign-spotting by +9.4 pp. We provide baselines and release data to stimulate future research.
               </p>
@@ -160,75 +237,125 @@
     </section>
     <!-- End paper abstract -->
 
-    <section class="hero ">
-      <div class="hero-body">
-        <div class="container is-max-desktop">
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-full">
-              <h2 class="title is-2">Method</h2>
-              <div class="content has-text-justified">
-                <table class="table is-striped is-fullwidth is-light">
-                  <tbody>
-                    <tr>
-                      <td>
-                        <!-- <img src="static/MethodFigure.png" alt="Method figure"> -->
-                        <div class="placeholder" style="min-height:300px;">Method figure</div>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-                <p>
-                METHOD CAPTION
-                </p>
+    <!-- ISL-5K Visualizer: static/js/esc_isl5k.js -->
+    <section class="section" id="isl5k_section">
+      <div class="container is-max-desktop">
+        <div class="esc" id="isl5k">
+          <h2>Look up signs in ISL-5K</h2>
+          <p class="esc-lead">ISL-5K has 33.5K clips of 5.5K co-articulated signs, each cut from a news video and checked by an expert. We just made something for your convenience, to help you decide whether you want our dataset (we hope you do!). Please find the complete dataset on <a href="https://huggingface.co/datasets/sc0072/every-sign-counts" target="_blank"><img src="static/images/hf_logo.svg" alt="" style="height: 1.2em; vertical-align: -0.2em"> Hugging Face</a>.</p>
+
+          <form class="esc-row esc-search" id="isl5k_form">
+            <label for="isl5k_gloss" class="esc-small">Gloss</label>
+            <input id="isl5k_gloss" type="text" list="isl5k_options" autocomplete="off">
+            <datalist id="isl5k_options"></datalist>
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="esc-cols">
+            <div class="esc-main-col" style="flex-basis: 480px; gap: 12px">
+              <div class="esc-sign">
+                <div class="esc-box" id="isl5k_dict_box">
+                  <video muted loop playsinline preload="metadata"></video>
+                </div>
+                <div class="esc-sign-text">
+                  <div class="esc-row">
+                    <span class="esc-sign-gloss" id="isl5k_names"></span>
+                    <button type="button" class="esc-icon-btn" id="isl5k_reshuffle" aria-label="Reshuffle"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg></button>
+                    <button type="button" class="esc-icon-btn esc-narrow-only esc-right" id="isl5k_menu" aria-label="Related glosses"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+                  </div>
+                  <p class="esc-meaning"><span class="esc-dim">Meaning:</span> <span id="isl5k_meaning"></span></p>
+                </div>
               </div>
+
+              <div class="esc-grid-wrap">
+                <div class="esc-grid" id="isl5k_grid"></div>
+                <div class="esc-over" id="isl5k_message" hidden>
+                  <span id="isl5k_message_text"></span>
+                  <button type="button" id="isl5k_back">Go back</button>
+                </div>
+                <div class="esc-over list" id="isl5k_related_over" hidden></div>
+              </div>
+            </div>
+
+            <div class="esc-side esc-related esc-wide-only" id="isl5k_related_side"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ISL-Spot Visualizer: static/js/esc_islspot.js -->
+    <section class="section" id="islspot_section">
+      <div class="container is-max-desktop">
+        <div class="esc" id="islspot">
+          <h2>Check out ISL-Spot!</h2>
+          <p class="esc-lead">ISL-Spot is our benchmark of news videos in which every sign is marked with its gloss at the moment it occurs. It is for testing sign spotting, sign recognition (both <i>isolated</i> and <i>continuous</i>) and gloss-to-English translation. Below are a few examples.</p>
+
+          <div class="esc-row">
+            <button type="button" id="islspot_prev">Previous</button>
+            <button type="button" id="islspot_next">Next</button>
+            <button type="button" class="esc-icon-btn" id="islspot_reshuffle" aria-label="Reshuffle"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg></button>
+            <button type="button" class="esc-icon-btn esc-narrow-only esc-right" id="islspot_menu" aria-label="Glosses in this unit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+          </div>
+
+          <div class="esc-cols">
+            <div class="esc-main-col esc-ruled">
+              <div class="esc-box esc-wide" id="islspot_box">
+                <video id="islspot_video" muted playsinline preload="none"></video>
+              </div>
+
+              <p class="esc-caption" id="islspot_caption"></p>
+
+              <div class="esc-bar" id="islspot_bar">
+                <div class="esc-bar-fill"></div>
+                <div class="esc-bar-head"></div>
+              </div>
+
+              <div class="esc-row">
+                <button type="button" id="islspot_play">Play</button>
+                <b class="esc-small esc-right" id="islspot_now"></b>
+              </div>
+
+              <div class="esc-over list" id="islspot_over" hidden>
+                <div class="esc-side-title">Glosses in this unit</div>
+                <div id="islspot_over_list"></div>
+              </div>
+            </div>
+
+            <div class="esc-side esc-wide-only esc-ruled" style="flex-basis: 200px">
+              <div class="esc-side-title">Glosses in this unit</div>
+              <div class="esc-gloss-list" id="islspot_side_list"></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="hero is-light is-small">
-      <div class="hero-body">
-        <div class="container is-max-desktop">
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-full">
-              <h2 class="title is-2">Results</h2>
-              <h2 class="title is-4">SUBHEADING</h2>
-              <div class="content has-text-justified">
-                <p>
-                RESULTS TEXT
-                </p>
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-full">
+            <h2 class="title is-3">Data Collection Method</h2>
+            <img src="static/images/method.svg" alt="The mining loop: a backbone proposes candidate clips of each dictionary sign from subtitle cues, an annotator verifies them, and the backbone is finetuned on the accepted clips for the next round.">
+            <div class="content has-text-left esc-figure-caption">
+              <p>
+              Each round has three steps, shown here for the sign "hello". (a) We train a model to tell whether two clips show the same sign. (b) For a subtitle that contains the word, we slide a window over the video and keep the three windows closest to the sign's reference clips. (c) An expert accepts or rejects each one. Accepted clips become references for the next round.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <table class="table is-striped is-fullwidth video-table">
-                  <tbody>
-                    <!-- Row 1: copy a <tr> block per row of videos -->
-                    <tr>
-                      <td>
-                        <div class="video-container">
-                          <!--
-                          <video controls autoplay loop muted playsinline>
-                            <source src="static/videos/VIDEO.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                          </video>
-                          -->
-                          <div class="placeholder">Video</div>
-                        </div>
-                      </td>
-                      <td>
-                        <div class="video-container">
-                          <div class="placeholder">Video</div>
-                        </div>
-                      </td>
-                      <td>
-                        <div class="video-container">
-                          <div class="placeholder">Video</div>
-                        </div>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-              </div>
+    <section class="section hero">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-full">
+            <h2 class="title is-3">Data Scaling</h2>
+            <img src="static/images/spotting_plot.svg" alt="Plot of spotting accuracy on ISL-Spot against the share of ISL-5K used.">
+            <div class="content has-text-left esc-figure-caption">
+              <p>
+              Sign spotting on ISL-Spot as we use more of ISL-5K, from 10% to 100% of the clips of each sign, with a Video Swin backbone. Adding the clips as references raises accuracy from 0.420 to 0.552. Finetuning the backbone on them as well raises it to 0.629.
+              </p>
             </div>
           </div>
         </div>
@@ -236,27 +363,35 @@
     </section>
 
 
-    <section class="hero">
-      <div class="hero-body">
-        <div class="container is-max-desktop">
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-full">
-              <h2 class="title is-2">Comparisons</h2>
-
-              <!-- <img src="static/ComparisonFigure.png" alt="Comparisons"> -->
-              <div class="placeholder" style="min-height:300px;">Comparison figure</div>
-
-              <div class="content has-text-justified">
-                <p>
-                COMPARISONS TEXT
-                </p>
-              </div>
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Get Involved</h2>
+            <div class="content has-text-left">
+              <p>
+              We are very open to collaborations. We want to scale up data collection, and we are looking for funding as well as partnership with Deaf-talent networks. If you are a Deaf signer, an interpreter or a teacher and want to take part, write to us too. And if you spot a sign or a gloss that we got wrong, please tell us. Please reach out to us at <a href="mailto:sumit.chaturvedi@yale.edu">sumit.chaturvedi@yale.edu</a>.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Dataset Rights</h2>
+            <div class="content has-text-left">
+              <p>
+              The dictionary videos come from the ISLRTC dictionary and the news videos from ISH News. Rights to all videos remain with their original owners. The annotations are released under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
       <!--BibTex citation -->
       <section class="section hero is-light" id="BibTeX">
@@ -287,6 +422,11 @@
           </div>
         </div>
       </footer>
+
+      <script src="static/js/esc_common.js"></script>
+      <script src="static/js/esc_game.js"></script>
+      <script src="static/js/esc_isl5k.js"></script>
+      <script src="static/js/esc_islspot.js"></script>
 
       <!-- Statcounter tracking code -->
 

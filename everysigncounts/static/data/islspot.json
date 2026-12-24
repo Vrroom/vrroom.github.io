@@ -1,0 +1,887 @@
+[
+ {
+  "id": 292,
+  "youtube_id": "4dih-HQR3rY",
+  "unit_idx": 1,
+  "clip_start": 8.34,
+  "duration": 9.44,
+  "caption": "You\u2019d probably enjoy snuggling up in a warm blanket, wouldn\u2019t you? Yes! I too enjoy it.",
+  "marks": [
+   {
+    "gloss": "SLEEP",
+    "t": 1.55,
+    "sign_id": "1c224e6e7ea0a8268ec8fd1afb159d2b"
+   },
+   {
+    "gloss": "BLANKET",
+    "t": 2.7,
+    "sign_id": "48cf5d8fa64dfa889fc7b6e71ec2927a"
+   },
+   {
+    "gloss": "HAPPY",
+    "t": 4.12,
+    "sign_id": "55df1fab155588e778c48a9a1e3733ad"
+   },
+   {
+    "gloss": "SLEEP",
+    "t": 5.08,
+    "sign_id": "1c224e6e7ea0a8268ec8fd1afb159d2b"
+   },
+   {
+    "gloss": "CORRECT",
+    "t": 5.89,
+    "sign_id": "c65e07776f992bb630b90e2f33faed77"
+   },
+   {
+    "gloss": "ALL",
+    "t": 6.41,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "YES",
+    "t": 7.07,
+    "sign_id": "40d1d9f69eb7382eafb1357c4de5c207"
+   },
+   {
+    "gloss": "ME",
+    "t": 7.53,
+    "sign_id": "e808634c872c0593054c726aba1ad59f"
+   },
+   {
+    "gloss": "SAME",
+    "t": 7.97,
+    "sign_id": "2f540679a3eba065fd22fe95b8ee2492"
+   }
+  ]
+ },
+ {
+  "id": 295,
+  "youtube_id": "4dih-HQR3rY",
+  "unit_idx": 4,
+  "clip_start": 46.94,
+  "duration": 10.12,
+  "caption": "Why do people cover their face while sleeping? I'll share 3 major reasons.",
+  "marks": [
+   {
+    "gloss": "ALL",
+    "t": 0.79,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "WHAT",
+    "t": 1.8,
+    "sign_id": "605ba112576fbc540872c2733cd7c7c1"
+   },
+   {
+    "gloss": "BLANKET",
+    "t": 2.92,
+    "sign_id": "48cf5d8fa64dfa889fc7b6e71ec2927a"
+   },
+   {
+    "gloss": "FACE",
+    "t": 3.56,
+    "sign_id": null
+   },
+   {
+    "gloss": "WHAT",
+    "t": 4.24,
+    "sign_id": "605ba112576fbc540872c2733cd7c7c1"
+   },
+   {
+    "gloss": "*P",
+    "t": 4.97,
+    "sign_id": null
+   },
+   {
+    "gloss": "WHAT",
+    "t": 5.47,
+    "sign_id": "605ba112576fbc540872c2733cd7c7c1"
+   },
+   {
+    "gloss": "WANT",
+    "t": 5.79,
+    "sign_id": "e9fc60f88a00fa583ff280c80c83a4e0"
+   },
+   {
+    "gloss": "POINTS",
+    "t": 6.52,
+    "sign_id": "116df1433dd38476f936715580943cb1"
+   },
+   {
+    "gloss": "3",
+    "t": 6.86,
+    "sign_id": "f412d0a2e8800e3f4bdf018e7333cfad"
+   },
+   {
+    "gloss": "1",
+    "t": 7.0,
+    "sign_id": "b5d12a5fec3309bd916cb44588e49dd0"
+   },
+   {
+    "gloss": "2",
+    "t": 7.2,
+    "sign_id": "49282261c9809b3df089225a8ae456aa"
+   },
+   {
+    "gloss": "3",
+    "t": 7.4,
+    "sign_id": "f412d0a2e8800e3f4bdf018e7333cfad"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 7.66,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   },
+   {
+    "gloss": "WHAT",
+    "t": 9.44,
+    "sign_id": "605ba112576fbc540872c2733cd7c7c1"
+   }
+  ]
+ },
+ {
+  "id": 314,
+  "youtube_id": "4dih-HQR3rY",
+  "unit_idx": 23,
+  "clip_start": 316.26,
+  "duration": 12.24,
+  "caption": "It is important to breathe freely. You may even wear a shawl but keep your nose and mouth uncovered.",
+  "marks": [
+   {
+    "gloss": "IMPORTANT",
+    "t": 0.67,
+    "sign_id": "847d726ddb9f88080e7ebc9bd6c89c20"
+   },
+   {
+    "gloss": "YOU",
+    "t": 1.1,
+    "sign_id": "2b9fb7d7a36b6fc8c5ff733df92601ed"
+   },
+   {
+    "gloss": "BREATHE",
+    "t": 1.48,
+    "sign_id": "4d918ff5d209ef74eab6f507dd090018"
+   },
+   {
+    "gloss": "INHALE",
+    "t": 2.55,
+    "sign_id": null
+   },
+   {
+    "gloss": "EXHALE",
+    "t": 3.11,
+    "sign_id": null
+   },
+   {
+    "gloss": "IMPORTANT",
+    "t": 3.83,
+    "sign_id": "847d726ddb9f88080e7ebc9bd6c89c20"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 4.61,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   },
+   {
+    "gloss": "SHAWL",
+    "t": 5.46,
+    "sign_id": "3970dcbcb61a79178f91a3d5f1c00ba2"
+   },
+   {
+    "gloss": "WHATEVER",
+    "t": 6.67,
+    "sign_id": "2800e789f8c44334483eed352350a5dc"
+   },
+   {
+    "gloss": "ALL",
+    "t": 7.43,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "DO",
+    "t": 7.7,
+    "sign_id": "e67a8f8610118867cc89f96eed871a0e"
+   },
+   {
+    "gloss": "NOSE",
+    "t": 8.03,
+    "sign_id": "79d980fd8b3aab56fc6ac70e325e662a"
+   },
+   {
+    "gloss": "MOUTH",
+    "t": 8.46,
+    "sign_id": "35c0286be167bf3035b455d71fe51527"
+   },
+   {
+    "gloss": "IMPORTANT",
+    "t": 8.83,
+    "sign_id": "847d726ddb9f88080e7ebc9bd6c89c20"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 9.66,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   },
+   {
+    "gloss": "INFORM",
+    "t": 10.59,
+    "sign_id": "16cf057dce8737ce630a07696ce1b7ce"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 11.31,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   }
+  ]
+ },
+ {
+  "id": 315,
+  "youtube_id": "4dih-HQR3rY",
+  "unit_idx": 24,
+  "clip_start": 328.02,
+  "duration": 13.32,
+  "caption": "If you follow these tips, you may get a sound sleep. This will help you stay focused and calm. Follow these tips to stay safe.",
+  "marks": [
+   {
+    "gloss": "POINTS",
+    "t": 0.75,
+    "sign_id": "116df1433dd38476f936715580943cb1"
+   },
+   {
+    "gloss": "TELL",
+    "t": 1.35,
+    "sign_id": "2b8bb0aabe5b1188d70243a74d971b45"
+   },
+   {
+    "gloss": "YOU",
+    "t": 1.35,
+    "sign_id": "2b9fb7d7a36b6fc8c5ff733df92601ed"
+   },
+   {
+    "gloss": "ALL",
+    "t": 1.98,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "DO",
+    "t": 2.57,
+    "sign_id": "e67a8f8610118867cc89f96eed871a0e"
+   },
+   {
+    "gloss": "THEN",
+    "t": 3.22,
+    "sign_id": null
+   },
+   {
+    "gloss": "SLEEP",
+    "t": 3.56,
+    "sign_id": "1c224e6e7ea0a8268ec8fd1afb159d2b"
+   },
+   {
+    "gloss": "WELL",
+    "t": 4.04,
+    "sign_id": "9c239bdb7cc9a9bd9d2ab4c456f760aa"
+   },
+   {
+    "gloss": "YOU",
+    "t": 4.36,
+    "sign_id": "2b9fb7d7a36b6fc8c5ff733df92601ed"
+   },
+   {
+    "gloss": "FEEL",
+    "t": 4.68,
+    "sign_id": "5bd190f1c69e3f27929a3a5e0c83915c"
+   },
+   {
+    "gloss": "BODY",
+    "t": 5.23,
+    "sign_id": "a24432b9fd293094a7759087d79c91ff"
+   },
+   {
+    "gloss": "NEXT",
+    "t": 5.58,
+    "sign_id": null
+   },
+   {
+    "gloss": "WORK",
+    "t": 5.83,
+    "sign_id": "803f6c4e92cb8345f562267d18f4caf5"
+   },
+   {
+    "gloss": "FOCUS",
+    "t": 6.1,
+    "sign_id": "066023fd05dddd3097b15d0c2bd204d8"
+   },
+   {
+    "gloss": "CONTINUE",
+    "t": 7.06,
+    "sign_id": "cfb74287738fbe4cf20abf50fe8bfa55"
+   },
+   {
+    "gloss": "IRRITATED",
+    "t": 7.71,
+    "sign_id": null
+   },
+   {
+    "gloss": "NOTHING",
+    "t": 8.91,
+    "sign_id": "1ada498bd005667fd7fd827dffcf2e00"
+   },
+   {
+    "gloss": "ALL",
+    "t": 10.21,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "USE",
+    "t": 10.61,
+    "sign_id": "45b967eb3ba8ba95d3f63f7da01f4d90"
+   },
+   {
+    "gloss": "SAFE",
+    "t": 11.19,
+    "sign_id": "10398833aa4f06dc3b6004ef26796ba5"
+   },
+   {
+    "gloss": "LIFE",
+    "t": 11.6,
+    "sign_id": "6e8959820aec05f55c4a3f097aae5d5a"
+   },
+   {
+    "gloss": "ALL",
+    "t": 12.17,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   }
+  ]
+ },
+ {
+  "id": 236,
+  "youtube_id": "2tx6EBxdwKk",
+  "unit_idx": 7,
+  "clip_start": 81.819,
+  "duration": 9.24,
+  "caption": "No do you know who is Amul? We all know Amul is very well-known for its dairy products.",
+  "marks": [
+   {
+    "gloss": "YOU",
+    "t": 0.621,
+    "sign_id": "2b9fb7d7a36b6fc8c5ff733df92601ed"
+   },
+   {
+    "gloss": "KNOW",
+    "t": 0.721,
+    "sign_id": "43d8fe18432dbf048fba0c2ce2757d18"
+   },
+   {
+    "gloss": "AMUL",
+    "t": 1.421,
+    "sign_id": null
+   },
+   {
+    "gloss": "WHO",
+    "t": 2.061,
+    "sign_id": "84fefdad4ff73a5c4e31580bac670b69"
+   },
+   {
+    "gloss": "WORD",
+    "t": 2.391,
+    "sign_id": "9fc99a0ffe2583464767e8aa82941c2b"
+   },
+   {
+    "gloss": "*P",
+    "t": 2.641,
+    "sign_id": null
+   },
+   {
+    "gloss": "AMUL",
+    "t": 3.211,
+    "sign_id": null
+   },
+   {
+    "gloss": "I",
+    "t": 3.861,
+    "sign_id": null
+   },
+   {
+    "gloss": "KNOW",
+    "t": 4.161,
+    "sign_id": "43d8fe18432dbf048fba0c2ce2757d18"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 4.471,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   },
+   {
+    "gloss": "FAMOUS",
+    "t": 4.821,
+    "sign_id": "2ff231621cb98cb87f029ce77c17b0fc"
+   },
+   {
+    "gloss": "DAILY",
+    "t": 6.151,
+    "sign_id": "bee511d5a3b725852b37d295025047a6"
+   },
+   {
+    "gloss": "SEE",
+    "t": 6.671,
+    "sign_id": "7ee0f11a6551d80ac6414b04e6ad0b60"
+   },
+   {
+    "gloss": "MILK",
+    "t": 7.571,
+    "sign_id": "0af5b4b7eeafa87c65cf231fe49ba98d"
+   },
+   {
+    "gloss": "SELL",
+    "t": 7.811,
+    "sign_id": "f8649e761f437d884773a9ee0a42d103"
+   },
+   {
+    "gloss": "PACKET",
+    "t": 8.631,
+    "sign_id": null
+   }
+  ]
+ },
+ {
+  "id": 274,
+  "youtube_id": "2tx6EBxdwKk",
+  "unit_idx": 45,
+  "clip_start": 582.289,
+  "duration": 9.012,
+  "caption": "This is mixed with vegetarian feed and given to cows, who then produce milk.",
+  "marks": [
+   {
+    "gloss": "MIX",
+    "t": 1.081,
+    "sign_id": "175c7ff512c38b2f47b29caaadb4e0df"
+   },
+   {
+    "gloss": "GIVE",
+    "t": 2.281,
+    "sign_id": "936cd188971cca8b7a3ec88894b4989a"
+   },
+   {
+    "gloss": "*P",
+    "t": 3.001,
+    "sign_id": null
+   },
+   {
+    "gloss": "COW",
+    "t": 3.311,
+    "sign_id": "5fc08f24c16bbaf316a268b1acd82602"
+   },
+   {
+    "gloss": "EAT",
+    "t": 3.841,
+    "sign_id": "0567c9681f1e0ade37bf216f790ff0df"
+   },
+   {
+    "gloss": "MEAN",
+    "t": 4.961,
+    "sign_id": "01610ea27ab0fd91db6215686132d77a"
+   },
+   {
+    "gloss": "INTAKE",
+    "t": 5.361,
+    "sign_id": "6ad3f48e3a9764dd9bbaf3af9ba05f92"
+   },
+   {
+    "gloss": "MIX",
+    "t": 5.811,
+    "sign_id": "175c7ff512c38b2f47b29caaadb4e0df"
+   },
+   {
+    "gloss": "DISSOLVE",
+    "t": 6.771,
+    "sign_id": "0e3ae09df1d92729affc53a129f65b28"
+   },
+   {
+    "gloss": "MILK",
+    "t": 7.511,
+    "sign_id": "0af5b4b7eeafa87c65cf231fe49ba98d"
+   }
+  ]
+ },
+ {
+  "id": 284,
+  "youtube_id": "2tx6EBxdwKk",
+  "unit_idx": 52,
+  "clip_start": 675.69,
+  "duration": 11.434,
+  "caption": "They ensure local production, supporting their farmers and protecting them from outside companies.",
+  "marks": [
+   {
+    "gloss": "ANY",
+    "t": 0.77,
+    "sign_id": "83e18e51fc3e70f63e722f3ac4aa5c31"
+   },
+   {
+    "gloss": "COME",
+    "t": 1.8,
+    "sign_id": "41705d9027464d1f4f1dc224df8999cb"
+   },
+   {
+    "gloss": "NO",
+    "t": 2.17,
+    "sign_id": "1ea7cbabac880e18cfc1c285f07abd4a"
+   },
+   {
+    "gloss": "OWN",
+    "t": 2.54,
+    "sign_id": "9cd19f2372dcb715901bf53d85960322"
+   },
+   {
+    "gloss": "AREA",
+    "t": 3.07,
+    "sign_id": "0025ea58362f4204728d6652bfd1ab2f"
+   },
+   {
+    "gloss": "FARMER",
+    "t": 3.72,
+    "sign_id": null
+   },
+   {
+    "gloss": "OWN",
+    "t": 4.08,
+    "sign_id": "9cd19f2372dcb715901bf53d85960322"
+   },
+   {
+    "gloss": "LOCAL",
+    "t": 4.67,
+    "sign_id": "79ef6f2dfbbf2e8e454e2f148e846b81"
+   },
+   {
+    "gloss": "GIVE",
+    "t": 5.51,
+    "sign_id": "936cd188971cca8b7a3ec88894b4989a"
+   },
+   {
+    "gloss": "MILK",
+    "t": 5.67,
+    "sign_id": "0af5b4b7eeafa87c65cf231fe49ba98d"
+   },
+   {
+    "gloss": "BUSINESS",
+    "t": 6.33,
+    "sign_id": "8059807e9cbb84021268e129167c4edd"
+   },
+   {
+    "gloss": "BUSINESS",
+    "t": 7.25,
+    "sign_id": "8059807e9cbb84021268e129167c4edd"
+   },
+   {
+    "gloss": "GROW",
+    "t": 7.7,
+    "sign_id": null
+   },
+   {
+    "gloss": "OWN",
+    "t": 8.05,
+    "sign_id": "9cd19f2372dcb715901bf53d85960322"
+   },
+   {
+    "gloss": "AREA",
+    "t": 8.42,
+    "sign_id": "0025ea58362f4204728d6652bfd1ab2f"
+   },
+   {
+    "gloss": "PUNJAB",
+    "t": 8.93,
+    "sign_id": "47621dad5f3af5f71dc5d54a87449028"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 9.27,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   },
+   {
+    "gloss": "*P",
+    "t": 9.77,
+    "sign_id": null
+   },
+   {
+    "gloss": "KARNATAKA",
+    "t": 9.99,
+    "sign_id": "2ef01da067d70563d6a78d34e8ebf756"
+   },
+   {
+    "gloss": "HAVE",
+    "t": 10.49,
+    "sign_id": "183a5023da0884aeab8b706bfe4310c3"
+   }
+  ]
+ },
+ {
+  "id": 226,
+  "youtube_id": "2Q1sBTiF1jI",
+  "unit_idx": 12,
+  "clip_start": 160.681,
+  "duration": 10.547,
+  "caption": "You all saw the important points as to how to escape from a sinking car. Do explain the escape plan to your friends and family.",
+  "marks": [
+   {
+    "gloss": "POINTS",
+    "t": 0.879,
+    "sign_id": "116df1433dd38476f936715580943cb1"
+   },
+   {
+    "gloss": "ALL",
+    "t": 1.299,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "SAW",
+    "t": 1.849,
+    "sign_id": null
+   },
+   {
+    "gloss": "IMPORTANT",
+    "t": 2.749,
+    "sign_id": "847d726ddb9f88080e7ebc9bd6c89c20"
+   },
+   {
+    "gloss": "SAFE",
+    "t": 3.229,
+    "sign_id": "10398833aa4f06dc3b6004ef26796ba5"
+   },
+   {
+    "gloss": "CAR",
+    "t": 3.959,
+    "sign_id": "cdb244b41a1e8cf85dcdd5fdac6314c0"
+   },
+   {
+    "gloss": "BUT",
+    "t": 4.879,
+    "sign_id": null
+   },
+   {
+    "gloss": "ALL",
+    "t": 5.149,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "FRIEND",
+    "t": 5.959,
+    "sign_id": "aff79a9d930c8d7b85bb666d996e4a84"
+   },
+   {
+    "gloss": "OR",
+    "t": 6.659,
+    "sign_id": null
+   },
+   {
+    "gloss": "FAMILY",
+    "t": 7.289,
+    "sign_id": null
+   },
+   {
+    "gloss": "YOU",
+    "t": 8.419,
+    "sign_id": "2b9fb7d7a36b6fc8c5ff733df92601ed"
+   },
+   {
+    "gloss": "INFORM",
+    "t": 8.719,
+    "sign_id": "16cf057dce8737ce630a07696ce1b7ce"
+   },
+   {
+    "gloss": "MUST",
+    "t": 9.619,
+    "sign_id": "b7c504cb3637aab8af5372a22495acdb"
+   }
+  ]
+ },
+ {
+  "id": 227,
+  "youtube_id": "2Q1sBTiF1jI",
+  "unit_idx": 13,
+  "clip_start": 170.348,
+  "duration": 9.396,
+  "caption": "Keep these safety tools ready. So that you are ready in case of any eventuality. One more important point, keep the glass-breaking tool in your car.",
+  "marks": [
+   {
+    "gloss": "DO",
+    "t": 0.812,
+    "sign_id": "e67a8f8610118867cc89f96eed871a0e"
+   },
+   {
+    "gloss": "BUY",
+    "t": 1.302,
+    "sign_id": "686c5fdfea92b7afb86f1d8e2f6321da"
+   },
+   {
+    "gloss": "THINGS",
+    "t": 1.742,
+    "sign_id": "9989c8d85b244bde8f1322d2b026f22b"
+   },
+   {
+    "gloss": "READY",
+    "t": 2.062,
+    "sign_id": "d46e198def1cbd90f772ddd8ef1157eb"
+   },
+   {
+    "gloss": "AFTER",
+    "t": 2.682,
+    "sign_id": "93d44a9c0d0b2ef4aca2d4bf02f7df6f"
+   },
+   {
+    "gloss": "HAPPEN",
+    "t": 3.022,
+    "sign_id": "e6b1d4027a88df57cb12fdc2e9eb78c5"
+   },
+   {
+    "gloss": "DON'T",
+    "t": 3.492,
+    "sign_id": "bcfe6c88a58e1aefaef1aa013cbfece9"
+   },
+   {
+    "gloss": "KNOW",
+    "t": 3.772,
+    "sign_id": "43d8fe18432dbf048fba0c2ce2757d18"
+   },
+   {
+    "gloss": "ALL",
+    "t": 4.122,
+    "sign_id": "378c8d7c8c13b4bdf0f9dd27d30922e2"
+   },
+   {
+    "gloss": "READY",
+    "t": 4.512,
+    "sign_id": "d46e198def1cbd90f772ddd8ef1157eb"
+   },
+   {
+    "gloss": "FIRST",
+    "t": 5.592,
+    "sign_id": "43ad3de9dfa7fe78144f528d98d4fb25"
+   },
+   {
+    "gloss": "IMPORTANT",
+    "t": 5.932,
+    "sign_id": "847d726ddb9f88080e7ebc9bd6c89c20"
+   },
+   {
+    "gloss": "TOOLS",
+    "t": 6.762,
+    "sign_id": "229d25929e62c6150be7081a52ad03c7"
+   },
+   {
+    "gloss": "*P",
+    "t": 7.732,
+    "sign_id": null
+   },
+   {
+    "gloss": "KEEP",
+    "t": 8.482,
+    "sign_id": "426b39d635bf097559f2a2056b99e0f5"
+   }
+  ]
+ },
+ {
+  "id": 330,
+  "youtube_id": "4k4xiXGymRw",
+  "unit_idx": 14,
+  "clip_start": 186.62,
+  "duration": 11.84,
+  "caption": "NDFN works towards communication and education for the Deaf community. Kudos! Indeed, a proud moment.",
+  "marks": [
+   {
+    "gloss": "COMMUNICATION",
+    "t": 1.76,
+    "sign_id": null
+   },
+   {
+    "gloss": "DIFFERENT",
+    "t": 2.35,
+    "sign_id": "71b39d76e27d9c7e64324933ddaa4e53"
+   },
+   {
+    "gloss": "EDUCATION",
+    "t": 2.91,
+    "sign_id": "608e731943efa22eccce6ffc0fc416bb"
+   },
+   {
+    "gloss": "DIFFERENT",
+    "t": 3.85,
+    "sign_id": "71b39d76e27d9c7e64324933ddaa4e53"
+   },
+   {
+    "gloss": "INCLUDE",
+    "t": 4.32,
+    "sign_id": "59d2ad019eedb6e9ca5e4000cc45d37a"
+   },
+   {
+    "gloss": "*P",
+    "t": 4.75,
+    "sign_id": null
+   },
+   {
+    "gloss": "ASSOCIATION",
+    "t": 5.18,
+    "sign_id": "da410190b9326c0256f606331c840e8a"
+   },
+   {
+    "gloss": "DEAF",
+    "t": 5.65,
+    "sign_id": "519fc880d13d98a0a1506d2a7e947a16"
+   },
+   {
+    "gloss": "NEPAL",
+    "t": 5.96,
+    "sign_id": "dc3ecf9794d72fce1abda26f5866a430"
+   },
+   {
+    "gloss": "OWN",
+    "t": 6.4,
+    "sign_id": "9cd19f2372dcb715901bf53d85960322"
+   },
+   {
+    "gloss": "RESPONSIBILITY",
+    "t": 6.78,
+    "sign_id": "2fcadd360abc993f249a2d3d00256cd9"
+   },
+   {
+    "gloss": "MANAGE",
+    "t": 7.28,
+    "sign_id": "ace142c55c7308614c60b8e4e2d7ac8b"
+   },
+   {
+    "gloss": "I",
+    "t": 8.2,
+    "sign_id": null
+   },
+   {
+    "gloss": "SEE",
+    "t": 8.4,
+    "sign_id": "7ee0f11a6551d80ac6414b04e6ad0b60"
+   },
+   {
+    "gloss": "THIS",
+    "t": 8.89,
+    "sign_id": "ad6c8f2323ff0dcd1833e528b9989a99"
+   },
+   {
+    "gloss": "BEST",
+    "t": 9.13,
+    "sign_id": "038e2bffb9e6b2a411e9088e9696e308"
+   },
+   {
+    "gloss": "I",
+    "t": 9.9,
+    "sign_id": null
+   },
+   {
+    "gloss": "PROUD",
+    "t": 10.15,
+    "sign_id": "4dd427f529b8c19c6cd7d9a362207419"
+   },
+   {
+    "gloss": "GOOD",
+    "t": 11.05,
+    "sign_id": "65eb311139e038327ef2eb9032cabc60"
+   }
+  ]
+ }
+]
