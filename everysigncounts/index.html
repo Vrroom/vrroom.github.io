@@ -401,13 +401,13 @@
     </section>
 
       <!--BibTex citation -->
-      <section class="section has-background-white-ter" id="BibTeX">
-        <div class="container is-max-desktop">
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-four-fifths">
-              <h2 class="title is-3">BibTeX</h2>
-              <div class="content has-text-left">
-<pre><code>@misc{chaturvedi2026signcountshumanintheloopmining,
+      <section class="section" id="BibTeX">
+        <div class="container is-max-desktop content">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem">
+            <h2 class="title" style="margin: 0">BibTeX</h2>
+            <button type="button" id="bibtex_copy" style="font: inherit; font-size: 14px; padding: 4px 12px; min-height: 34px">Copy</button>
+          </div>
+<pre><code id="bibtex_code">@misc{chaturvedi2026signcountshumanintheloopmining,
       title={Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos},
       author={Sumit Chaturvedi and Suvrat Chaturvedi and Julie Dorsey},
       year={2026},
@@ -416,9 +416,6 @@
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2612.41394},
 }</code></pre>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
       <!--End BibTex citation -->
@@ -446,6 +443,7 @@
       <script src="static/js/esc_game.js"></script>
       <script src="static/js/esc_isl5k.js"></script>
       <script src="static/js/esc_islspot.js"></script>
+      <script src="static/js/esc_bibtex.js"></script>
 
       <!-- Statcounter tracking code -->
 
